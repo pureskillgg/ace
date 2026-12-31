@@ -23,7 +23,7 @@ jobs:
       - name: Setup
         uses: ./.github/actions/setup
         with:
-          node_version: '22'
+          node_version: '26'
       - name: Update npm for OIDC trusted publishing
         run: npm install -g npm@^11
       - name: Check version
